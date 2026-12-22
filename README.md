@@ -14,6 +14,19 @@ A simulation program for evaluating drainage pump truck allocation in flooded ar
 - Python 3
 - NumPy
 
+### 動作確認環境（Tested Environment）
+
+| 項目（Item） | バージョン・仕様（Version / Specification） |
+|---|---|
+| OS | Linux Mint 21.3 (Virginia) |
+| Architecture | x86_64 |
+| Python | 3.10.12 |
+| NumPy | 1.21.5 |
+
+上記の環境で動作確認および計算結果の検証を行っています。
+これらは動作確認時のバージョンであり、動作に必要な
+最低バージョンを示すものではありません。
+
 NumPyがインストールされていない場合：
 
 `python3 -m pip install numpy`
